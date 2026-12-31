@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <!-- Concentric sky-blue highlight crescent on the core sphere -->
+    <mask id="drappyHighlight">
+      <rect width="256" height="256" fill="#000000" />
+      <circle cx="120" cy="134" r="46" fill="#FFFFFF" />
+      <circle cx="131" cy="145" r="46" fill="#000000" />
+    </mask>
+    <!-- Front half of the tilted orbital ring passing in front of the sphere -->
+    <mask id="drappyFrontRing">
+      <rect x="-40" y="134" width="340" height="170" transform="rotate(-24 124 134)" fill="#FFFFFF" />
+    </mask>
+  </defs>
+
+  <!-- Deep midnight navy squircle badge matching brand & mascot cosmos -->
+  <rect width="256" height="256" rx="56" fill="#050B18" />
+  <rect x="6" y="6" width="244" height="244" rx="50" stroke="#23344F" stroke-width="6" />
+
+  <g transform="translate(128 128) scale(0.86) translate(-128 -126)">
+    <!-- Single unbroken back orbital ring -->
+    <ellipse
+      cx="124"
+      cy="134"
+      rx="96"
+      ry="32"
+      transform="rotate(-24 124 134)"
+      stroke="#50A0D0"
+      stroke-width="14"
+    />
+
+    <!-- Subtle slate-blue crescent cradle visible against the midnight navy badge -->
+    <path
+      d="M 168 161 A 58 58 0 1 1 98 79 A 51 51 0 1 0 162 164 Z"
+      fill="#1A2E52"
+    />
+
+    <!-- Cobalt blue core planet sphere -->
+    <circle cx="120" cy="134" r="50" fill="#3478F6" />
+
+    <!-- Concentric sky-blue highlight crescent -->
+    <circle cx="120" cy="134" r="50" fill="#67B7E8" opacity="0.78" mask="url(#drappyHighlight)" />
+
+    <!-- Front orbital ring with badge-colored negative-space separation -->
+    <g mask="url(#drappyFrontRing)">
+      <ellipse
+        cx="124"
+        cy="134"
+        rx="96"
+        ry="32"
+        transform="rotate(-24 124 134)"
+        stroke="#050B18"
+        stroke-width="28"
+      />
+      <ellipse
+        cx="124"
+        cy="134"
+        rx="96"
+        ry="32"
+        transform="rotate(-24 124 134)"
+        stroke="#50A0D0"
+        stroke-width="14"
+      />
+    </g>
+
+    <!-- Warm amber-orange 4-point guiding star (mascot hair accent) -->
+    <path
+      d="M 192 24 C 196 48 204 56 228 60 C 204 64 196 72 192 96 C 188 72 180 64 156 60 C 180 56 188 48 192 24 Z"
+      fill="#050B18"
+      stroke="#050B18"
+      stroke-width="14"
+      stroke-linejoin="miter"
+      stroke-miterlimit="4"
+    />
+    <path
+      d="M 192 24 C 196 48 204 56 228 60 C 204 64 196 72 192 96 C 188 72 180 64 156 60 C 180 56 188 48 192 24 Z"
+      fill="#E0862E"
+    />
+  </g>
+</svg>
